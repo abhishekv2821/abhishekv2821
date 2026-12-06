@@ -9,6 +9,8 @@
 <br>
 
 <img src="https://komarev.com/ghpvc/?username=abhishkevk2821&label=Profile%20Views&color=0e75b6&style=flat" />
+<img src="https://img.shields.io/github/followers/abhishkevk2821?label=Followers&style=flat&color=00F7FF" />
+<img src="https://img.shields.io/badge/Open%20to-Work-brightgreen?style=flat&logo=github" />
 
 </div>
 
@@ -20,19 +22,28 @@
 public class Abhishek {
 
     String role = "Backend Developer in Progress";
+    String location = "India 🇮🇳";
+    String pronouns = "He/Him";
 
     String[] currentlyLearning = {
-        "Java",
-        "Data Structures & Algorithms",
-        "Node.js",
-        "Express.js",
-        "MongoDB",
-        "REST APIs"
+        "Java ☕",
+        "Data Structures & Algorithms 📚",
+        "Node.js & Express.js 🚀",
+        "MongoDB & MySQL 🗄️",
+        "REST APIs & System Design 🏗️"
     };
 
-    String goal = "Become a strong software developer 🚀";
+    String[] exploreNext = {
+        "Spring Boot 🌱",
+        "Docker & Kubernetes 🐳",
+        "Redis & Caching ⚡",
+        "Microservices Architecture 🏛️",
+        "Open Source Contribution 🤝"
+    };
 
-    String mindset = "Build. Break. Learn. Repeat.";
+    String goal = "Build scalable, production-ready backend systems";
+    String mindset = "Build. Break. Learn. Repeat. 🔄";
+    boolean hiring = true;
 }
 ```
 
@@ -41,48 +52,51 @@ public class Abhishek {
 ## ⚡ Tech Stack
 
 ### 💻 Languages
-
 <p>
-<img src="https://skillicons.dev/icons?i=java,js,cpp,c" />
+<img src="https://skillicons.dev/icons?i=java,js,cpp,c&perline=8" />
 </p>
 
 ### 🚀 Backend & Database
-
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis&perline=8" />
 </p>
 
-### 🛠️ Tools
-
+### 🛠️ Tools & Platforms
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux&perline=8" />
+</p>
+
+### 📚 Currently Exploring
+<p>
+<img src="https://skillicons.dev/icons?i=spring,kafka,rabbitmq,aws,kubernetes&perline=8" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
+| Project | Description | Tech Stack | Status |
+|---------|-------------|------------|--------|
+| 🎓 **Student API** | RESTful backend API for managing student data with CRUD operations, validation & error handling | `Node.js` `Express.js` `MongoDB` `Mongoose` | ✅ Complete |
+| 📝 **Notes API** | Full-featured notes management API with authentication, pagination & search | `Node.js` `Express.js` `REST API` `JWT` | ✅ Complete |
+| 🧠 **Java DSA Journey** | Curated collection of DSA problems solved in Java — arrays, strings, trees, graphs, DP | `Java` `DSA` `Problem Solving` | 🔄 In Progress |
+| 🛒 **E-commerce Backend** *(Upcoming)* | Scalable e-commerce backend with Spring Boot, microservices & event-driven architecture | `Spring Boot` `PostgreSQL` `Kafka` `Docker` | 📅 Planned |
+
+<details>
+<summary><b>🔍 View more project details</b></summary>
+
 ### 🎓 Student API
-
-> RESTful backend API for managing student data.
-
-**Tech:** Node.js • Express.js • MongoDB
-
----
+- **Features**: CRUD operations, input validation, error handling, pagination, filtering
+- **Architecture**: Layered architecture (Controller → Service → Repository)
+- **Database**: MongoDB with Mongoose ODM
+- **Testing**: Unit tests with Jest, integration tests with Supertest
 
 ### 📝 Notes API
+- **Features**: JWT authentication, role-based access, full-text search, soft delete
+- **Security**: Password hashing with bcrypt, rate limiting, helmet.js
+- **Documentation**: Swagger/OpenAPI specs
 
-> Backend API for creating, reading, updating and deleting notes.
-
-**Tech:** Node.js • Express.js • REST API
-
----
-
-### 🧠 Java DSA
-
-> My journey of solving Data Structures & Algorithms problems using Java.
-
-**Tech:** Java • DSA • Problem Solving
+</details>
 
 ---
 
@@ -90,33 +104,35 @@ public class Abhishek {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=abhishkevk2821&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=abhishkevk2821&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="180"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishkevk2821&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-
-</div>
-
----
-
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=abhishkevk2821&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishkevk2821&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180"/>
 
 </div>
 
 ---
 
-🏆 GitHub Trophies
+## 🔥 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=abhishkevk2821&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" />
+<img src="https://streak-stats.demolab.com/?user=abhishkevk2821&theme=tokyonight&hide_border=true&fire=FF6B6B&currStreakLabel=00F7FF" />
 
 </div>
 
-## 🐍 My Contributions
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=abhishkevk2821&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=4" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
 
 <div align="center">
 
@@ -124,45 +140,94 @@ public class Abhishek {
 
 </div>
 
-🎯 2026 Goals
+---
 
-☑ Learn Java deeply
-☑ Master DSA
-☑ Build backend projects
-☑ Learn REST API development
-☐ Master Spring Boot
-☐ Build production-level applications
-☐ Contribute to Open Source
-☐ Land a Software Development Job 🚀
-
-💡 Developer Mindset
+## 🎯 2026 Goals
 
 <div align="center">
 
-"First make it work.
-Then make it right.
-Then make it better."
+| Goal | Status | Progress |
+|------|--------|----------|
+| 🟤 **Learn Java Deeply** | ✅ Done | ████████████ 100% |
+| 📚 **Master DSA Fundamentals** | ✅ Done | ████████████ 100% |
+| 🏗️ **Build Backend Projects** | ✅ Done | ████████████ 100% |
+| 🔌 **Learn REST API Development** | ✅ Done | ████████████ 100% |
+| 🌱 **Master Spring Boot** | 🔄 In Progress | ████████░░░░ 65% |
+| 🏭 **Build Production-Level Apps** | 🔄 In Progress | ██████░░░░░░ 50% |
+| 🤝 **Contribute to Open Source** | ⏳ Planned | ██░░░░░░░░░ 15% |
+| 💼 **Land Software Dev Role** | 🎯 Target | ░░░░░░░░░░░░ 0% |
 
 </div>
 
-📫 Connect With Me
+---
+
+## 💡 Developer Mindset
 
 <div align="center">
 
-<a href="https://github.com/abhishkevk2821">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+> **"First make it work.**  
+> **Then make it right.**  
+> **Then make it better."**  
+> — *Kent Beck*
 
-<a href="mailto:abhishekv2821@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+> **"Code is read more than it is written."**  
+> — *Guido van Rossum*
+
+> **"The best way to learn is to teach."**  
+> — *Richard Feynman*
 
 </div>
 
+---
+
+## 📈 Learning Journey
+
+```mermaid
+timeline
+    title My Backend Development Journey
+    
+    2024 Q1 : Started Java Basics
+            : Variables, Loops, OOP Concepts
+    2024 Q2 : Data Structures & Algorithms
+            : Arrays, Linked Lists, Trees, Graphs
+    2024 Q3 : Node.js & Express.js
+            : REST APIs, Middleware, Auth
+    2024 Q4 : Databases & Projects
+            : MongoDB, MySQL, Student/Notes API
+    2025 Q1 : Spring Boot Fundamentals
+            : Dependency Injection, JPA, Security
+    2025 Q2 : System Design & Scaling
+            : Caching, Message Queues, Microservices
+    2025 Q3 : Production Engineering
+            : Docker, CI/CD, Monitoring, Testing
+    2026 : 🎯 Job Ready Backend Developer
+```
+
+---
+
+## 📫 Connect With Me
+
 <div align="center">
 
-⚡ BUILD • LEARN • BREAK • FIX • REPEAT ⚡
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhishkevk2821)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishekv2821)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhishekv2821@gmail.com)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/abhishkevk2821)
+
+</div>
+
+---
+
+<div align="center">
+
+### ⚡ BUILD • LEARN • BREAK • FIX • REPEAT ⚡
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 
+</div>
+
+---
+
+<div align="center">
+<sub>Last updated: December 2026 • Made with ❤️ and lots of ☕</sub>
 </div>
