@@ -112,6 +112,14 @@ public class Abhishek {
 
 ---
 
+## 🧩 LeetCode Progress
+
+[![LeetCode statistics and activity heatmap for 1YzLxyKjei](https://leetcard.jacoblin.cool/1YzLxyKjei?theme=dark&ext=heatmap)](https://leetcode.com/u/1YzLxyKjei/)
+
+[LeetCode profile](https://leetcode.com/u/1YzLxyKjei/) · [Java solutions](https://github.com/abhishekv2821/LeetCode-DSA)
+
+---
+
 ## 🔥 Contribution Activity
 
 <div align="center">
