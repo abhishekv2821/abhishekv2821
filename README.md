@@ -8,7 +8,7 @@
 
 ## 👋 Hey, I'm Abhishek
 
-I'm an **MCA student specializing in AI and machine learning**. I build REST APIs with Node.js and Express, work with MongoDB, and practice algorithms in Java. Next, I want to connect machine learning models to the APIs I build.
+I'm an **MCA student specializing in AI and machine learning**. I build REST APIs with Node.js and Express, work with MongoDB, and practice algorithms in Java. I’m looking for a backend development internship.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,js,python,nodejs,express,mongodb,git,github,vscode&amp;theme=dark" alt="Java, JavaScript, Python, Node.js, Express, MongoDB, Git, GitHub and VS Code" />
@@ -24,11 +24,25 @@ I'm an **MCA student specializing in AI and machine learning**. I build REST API
 
 ## 🧩 Java & problem solving
 
-I keep my [Java solutions and complexity notes](https://github.com/abhishekv2821/LeetCode-DSA) together. My [Two Sum solution](https://github.com/abhishekv2821/LeetCode-DSA/blob/main/0001-two-sum/Solution.java) checks each pair at most once. It uses **O(1)** extra space and takes **O(n²)** time in the worst case.
+My [Java practice log](https://github.com/abhishekv2821/LeetCode-DSA#practice-log) compares approaches and their time and space costs. Try [Contains Duplicate](https://github.com/abhishekv2821/LeetCode-DSA/blob/main/217-contains-duplicate/contains-duplicate.java) alongside [Remove Duplicates](https://github.com/abhishekv2821/LeetCode-DSA/blob/main/26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.java). The first uses a hash set. The second takes advantage of sorted input to work in place.
 
 <div align="center">
 
 [![LeetCode statistics and activity heatmap for 1YzLxyKjei](https://leetcard.jacoblin.cool/1YzLxyKjei?theme=dark&ext=heatmap)](https://leetcode.com/u/1YzLxyKjei/)
+
+</div>
+
+## 🎯 What I’m learning in 2027
+
+- **Backend** · Add automated tests for successful requests, invalid input and missing records.
+- **Java** · Compare brute force and hash map solutions to Two Sum.
+- **AI & ML** · Train a small model in Python and expose predictions through a REST endpoint.
+
+## GitHub activity
+
+[![Public repositories, contributions, streaks and an animated contribution snake](./assets/activity.svg)](https://github.com/abhishekv2821?tab=overview)
+
+<div align="center">
 
 **[View my portfolio ↗](https://abhishekv2821.github.io/MyPortfolio/) · [Connect on LinkedIn ↗](https://www.linkedin.com/in/abhishek-vishwakarma-827516439)**
 
