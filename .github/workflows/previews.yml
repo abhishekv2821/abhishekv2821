@@ -1,0 +1,34 @@
+name: Project previews
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/previews.yml']
+permissions:
+  contents: write
+jobs:
+  previews:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Capture public portfolio and Task Manager with example data
+        run: |
+          mkdir -p demo/api
+          curl -fsSL https://raw.githubusercontent.com/abhishekv2821/Task-Manager-Api/master/public/index.html -o demo/index.html
+          echo '{"success":true,"data":[{"id":1,"title":"Review API responses","description":"Check status codes and JSON fields","completed":false,"priority":"high"},{"id":2,"title":"Write setup guide","description":"Include a local example","completed":true,"priority":"medium"}]}' > demo/api/tasks
+          python3 -m http.server 8181 -b 127.0.0.1 -d demo &
+          capture() {
+            google-chrome --headless --disable-gpu --hide-scrollbars --window-size=1440,960 --virtual-time-budget=9000 --screenshot="$PWD/$1.png" "$2"
+            test "$(stat -c %s "$1.png")" -gt 15000
+          }
+          capture portfolio https://abhishekv2821.github.io/MyPortfolio/
+          capture tasks http://127.0.0.1:8181/
+      - name: Save screenshots
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for file in portfolio.png tasks.png; do
+            url="repos/abhishekv2821/abhishekv2821/contents/assets/$file"
+            sha=$(gh api "$url" --jq .sha 2>/dev/null || true)
+            base64 -w0 "$file" | jq -Rs --arg sha "$sha" '{message:"Update project screenshot",content:.} + (if $sha=="" then {} else {sha:$sha} end)' | gh api -X PUT "$url" --input - --silent
+          done
