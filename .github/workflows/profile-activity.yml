@@ -1,0 +1,59 @@
+name: Profile activity
+on:
+  schedule:
+    - cron: '17 19 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile-activity.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Draw contribution calendar and streaks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import datetime, os, json, urllib.request, base64
+          def api(path, data=None, method=None):
+              headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Content-Type':'application/json'}
+              req=urllib.request.Request('https://api.github.com/'+path, headers=headers, data=json.dumps(data).encode() if data else None, method=method)
+              return json.load(urllib.request.urlopen(req,timeout=30))
+          q='query { user(login:"abhishekv2821"){repositories(privacy:PUBLIC, ownerAffiliations:OWNER){totalCount} contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}'
+          u=api('graphql',{'query':q})['data']['user']
+          days=[(d['date'],d['contributionCount']) for w in u['contributionsCollection']['contributionCalendar']['weeks'] for d in w['contributionDays']]
+          run=best=0
+          for date,count in days:
+              run=run+1 if count else 0
+              best=max(best,run)
+          cards=[('Public repos',u['repositories']['totalCount']),('Contributions',sum(n for _,n in days)),('Current streak',str(run)+'d'),('Best streak',str(best)+'d')]
+          svg='<svg xmlns="http://www.w3.org/2000/svg" width="960" height="298" viewBox="0 0 960 298"><rect width="960" height="298" rx="18" fill="#0c1128"/><g font-family="Arial,sans-serif" fill="#c6cbea">'
+          svg+=f'<text x="28" y="32" font-size="17">GitHub activity  /  {days[0][0]} to {days[-1][0]}</text>'
+          for i,(label,value) in enumerate(cards):
+              x=28+i*230
+              svg+=f'<rect x="{x}" y="49" width="214" height="86" rx="10" fill="#1c2143"/><text x="{x+15}" y="78" font-size="18">{label}</text><text x="{x+15}" y="118" fill="#6df4da" font-size="34" font-weight="bold">{value}</text>'
+          points=[]
+          for i,(date,n) in enumerate(days[-364:]):
+              x,y=31+17.3*(i//7),156+18*(i%7)
+              color=['#262d50','#5752ac','#916bea','#e477d3','#ffb677'][min(4,n)]
+              svg+=f'<rect x="{x:.1f}" y="{y}" width="14" height="14" rx="3" fill="{color}"><title>{date} / {n}</title></rect>'
+              if n: points.append((x+7,y+7))
+          path='M14 163 '+' '.join(f'L{x:.1f} {y}' for x,y in points)+' L946 271'
+          svg+='</g><style>@media(prefers-reduced-motion:reduce){.snake{display:none}}</style><g class="snake">'
+          for i in reversed(range(10)):
+              svg+=f'<circle r="{7-i*.36}" fill="#64ffe2" opacity="{1-i*.085}"><animateMotion path="{path}" dur="14s" begin="{-1+i*.085}s" repeatCount="indefinite"/></circle>'
+          svg+='</g></svg>'
+          url='repos/abhishekv2821/abhishekv2821/contents/assets/activity.svg'
+          import urllib.error
+          payload={'message':'Refresh public activity card','content':base64.b64encode(svg.encode()).decode()}
+          try:
+              old=api(url)
+              if base64.b64decode(old['content'])==svg.encode(): quit()
+              payload['sha']=old['sha']
+          except urllib.error.HTTPError as e:
+              if e.code!=404: raise
+          api(url,payload,'PUT')
