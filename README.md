@@ -22,6 +22,14 @@ I'm an **MCA student specializing in AI and machine learning**. I build REST API
 | ⚡ **[Task Manager API](https://github.com/abhishekv2821/Task-Manager-Api)** | Create or complete a task and inspect the HTTP status and JSON response in the [browser interface](https://github.com/abhishekv2821/Task-Manager-Api/blob/master/public/index.html). |
 | 🌐 **[Personal Portfolio](https://abhishekv2821.github.io/MyPortfolio/)** | Explore my projects and skills on the [live site](https://abhishekv2821.github.io/MyPortfolio/) or browse the [source code](https://github.com/abhishekv2821/MyPortfolio). |
 
+<details>
+<summary>View project screenshots</summary>
+
+[![Task Manager with sample tasks and JSON responses](./assets/tasks.png)](https://github.com/abhishekv2821/Task-Manager-Api)
+[![Portfolio homepage](./assets/portfolio.png)](https://abhishekv2821.github.io/MyPortfolio/)
+
+</details>
+
 ## 🧩 Java & problem solving
 
 My [Java practice log](https://github.com/abhishekv2821/LeetCode-DSA#practice-log) compares approaches and their time and space costs. Try [Contains Duplicate](https://github.com/abhishekv2821/LeetCode-DSA/blob/main/217-contains-duplicate/contains-duplicate.java) alongside [Remove Duplicates](https://github.com/abhishekv2821/LeetCode-DSA/blob/main/26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.java). The first uses a hash set. The second takes advantage of sorted input to work in place.
